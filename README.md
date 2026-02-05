@@ -14,3 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+Cytometry In R
+- Location: London, UK
+- My Favorite Fluorophore: PE
+- Previous Coding Experience: none
+- What I Hope to Get From This Course: learn how to do cool clusters of cells
